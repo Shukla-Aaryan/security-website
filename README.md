@@ -15,7 +15,7 @@ A professional static business website developed and hosted for a security servi
 
 This website was built for a real-world business requirement to create a professional online identity for a security service company. The platform highlights business services, contact information, and company credibility through a clean, responsive, and user-friendly interface.
 
-The website was designed to:
+The website was designed to:-
 
 * Present security services professionally
 * Build customer trust and credibility
@@ -43,28 +43,6 @@ The website was designed to:
 * **Hosting:** GitHub Pages / Custom Hosting
 * **Domain Integration:** Connected custom domain
 * **Version Control:** Git & GitHub
-
----
-
-## Website Sections
-
-### Home Page
-
-Provides an overview of the company and introduces visitors to the business.
-
-### Services
-
-Displays the security services offered by the company.
-
-### About Section
-
-Shares information about the business, company values, and mission.
-
-### Contact Section
-
-Allows visitors to reach the company through contact details or inquiry options.
-
----
 
 ---
 
@@ -108,7 +86,6 @@ The website focuses on:
 ---
 
 ## Author
-
 **Aaryan Shukla**
 ---
 
