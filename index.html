@@ -4,9 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Trust Security Services</title>
+  <meta name="description" content="Trust Security Services: guards, facility management and compliance for corporates, industries and residential communities. 26+ years, 450+ client locations."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css"/>
 </head>
-<body>
+<body id="top">
 
 <!-- Top Bar -->
 <div class="top-bar">
@@ -16,26 +20,50 @@
 <!-- Header -->
 <header class="navbar">
   <div class="logo">
-    <img src="assets/images/Logo.png" alt="Logo">
+    <img src="assets/images/Logo.png" alt="Trust Security Services logo">
   </div>
-  <nav>
-    <a href="#">Home</a>
-    <a href="#">About</a>
-    <a href="#">Services</a>
-    <a href="#">Sector</a>
-    <a href="#">Career</a>
-    <a href="#">Contact</a>
+  <nav aria-label="Main">
+    <a href="#top">Home</a>
+    <a href="#why">About</a>
+    <a href="#services">Services</a>
+    <a href="#sectors">Sector</a>
+    <a href="https://wa.me/919870224548?text=Hi%2C%20I%20am%20interested%20in%20a%20career%20at%20Trust%20Security" target="_blank" rel="noopener">Career</a>
+    <a href="#contact">Contact</a>
   </nav>
-  <a class="cta-btn" href="https://wa.me/919870224548" target="_blank">
+  <a class="cta-btn" href="https://wa.me/919870224548" target="_blank" rel="noopener">
     Get Free Consultation
   </a>
 </header>
 
 <!-- Hero Section -->
-<section class="hero"></section>
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="hero-tag">Trust Security Services</p>
+      <h1>Security you can rely on, every shift, every site.</h1>
+      <p class="hero-sub">Trained guards, facility teams and full statutory compliance for corporates, factories and residential communities.</p>
+      <div class="hero-actions">
+        <a class="cta-btn big" href="https://wa.me/919870224548" target="_blank" rel="noopener">Get Free Consultation</a>
+        <a class="ghost-btn" href="#services">See our services</a>
+      </div>
+    </div>
+    <aside class="hero-panel" aria-label="Duty status">
+      <div class="panel-head"><span class="dot"></span> On duty now</div>
+      <ul>
+        <li><b>24/7</b><span>Monitoring and supervision</span></li>
+        <li><b>450+</b><span>Client locations covered</span></li>
+        <li><b>100%</b><span>Statutory compliance</span></li>
+      </ul>
+    </aside>
+  </div>
+</section>
 
 <!-- Services Section -->
-<section class="services-section">
+<section class="services-section" id="services">
+  <div class="section-head">
+    <h2>Everything your premises need, from one team</h2>
+    <p>Security, facility and compliance services managed under one roof.</p>
+  </div>
   <div class="services-container">
 
     <div class="service-card">
@@ -69,7 +97,7 @@
     </div>
 
     <div class="service-card">
-      <h3>Fire & Safety Services</h3>
+      <h3>Fire &amp; Safety Services</h3>
       <p>Trained staff and emergency response solutions for fire safety management.</p>
     </div>
 
@@ -101,8 +129,20 @@
   </div>
 </section>
 
+<!-- Sectors -->
+<section class="sectors" id="sectors">
+  <h2>Sectors we protect</h2>
+  <ul>
+    <li>Corporate offices</li>
+    <li>Factories and warehouses</li>
+    <li>Gated communities</li>
+    <li>Institutions</li>
+    <li>Events</li>
+  </ul>
+</section>
+
 <!-- Why Choose Us -->
-<section class="why-us">
+<section class="why-us" id="why">
   <div class="why-left">
     <h2>Why Choose Trust Security?</h2>
     <p class="why-sub">
@@ -112,7 +152,7 @@
 
     <ul>
       <li>26+ Years Experience</li>
-      <li>Experienced & Trained Workforce</li>
+      <li>Experienced &amp; Trained Workforce</li>
       <li>100% Statutory Compliant</li>
       <li>450+ Client Locations</li>
       <li>Diverse Service Portfolio</li>
@@ -120,26 +160,29 @@
   </div>
 
   <div class="why-right">
-    <div class="stat-box">26<br><span>Years Experience</span></div>
-    <div class="stat-box">450<br><span>Clients Served</span></div>
-    <div class="stat-box">100%<br><span>Compliance</span></div>
-    <div class="stat-box">10+<br><span>Service Areas</span></div>
+    <div class="stat-box"><em data-count="26">26</em><span>Years Experience</span></div>
+    <div class="stat-box"><em data-count="450">450</em><span>Clients Served</span></div>
+    <div class="stat-box"><em>100%</em><span>Compliance</span></div>
+    <div class="stat-box"><em data-count="10" data-suffix="+">10+</em><span>Service Areas</span></div>
   </div>
 </section>
 
 <!-- Contact Section -->
-<section class="contact-section">
+<section class="contact-section" id="contact">
   <h2>Contact Us Today</h2>
   <p>Need professional security services? Connect with us instantly.</p>
 
-  <a href="https://wa.me/919870224548" class="whatsapp-btn" target="_blank">
+  <a href="https://wa.me/919870224548" class="whatsapp-btn" target="_blank" rel="noopener">
     Chat on WhatsApp
   </a>
 </section>
 
-<a href="https://wa.me/919870224548" class="whatsapp-float" target="_blank">
+<footer class="footer">© Trust Security Services · trustsecurity.in</footer>
+
+<a href="https://wa.me/919870224548" class="whatsapp-float" target="_blank" rel="noopener">
   WhatsApp
 </a>
 
+<script src="js/main.js"></script>
 </body>
 </html>
